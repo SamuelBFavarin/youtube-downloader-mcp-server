@@ -27,6 +27,11 @@ This project is an **MCP (Multi-Channel Protocol) server** that allows Claude (o
    poetry install
    ```
 
+4. **Install FFmpeg**
+
+   Check and follow the instructions to install this tool using this website (https://ffmpeg.org/).
+   The `yt_dlp` needs FFmpeg to merge the audio and video files into a single mp4 file.
+
 ## Running the MCP Server
 
 Run the server using Poetry:
